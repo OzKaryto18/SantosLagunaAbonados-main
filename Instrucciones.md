@@ -42,6 +42,6 @@ Botón verde con una flecha que te regresa al inicio de la página.
 
 Publicación
 
-GitHub: sube el proyecto con git init, git add ., git commit, git remote add origin ... y git push.
+El proyecto ya esta publicado en github
 
-Servidor: sube los archivos al hosting, importa sql/santos.sql y cambia los datos de conexion.php por los del hosting.
+Servidor: importa sql/santos.sql y cambia los datos de conexion.php por los del hosting.
