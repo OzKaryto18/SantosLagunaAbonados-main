@@ -23,7 +23,7 @@ SantosLagunaAbonados/
 ├── imagenes/            Fotos del sitio
 ├── lib/fpdf/            Librería que hace el PDF
 └── sql/santos.sql       Base de datos
-Lo que agregué
+S
 
 1. Carrusel con jQuery (carrusel.js)
 Fotos que cambian solas en la página principal. También se cambian con las flechas o los puntitos.
